@@ -1,0 +1,72 @@
+[
+    {
+        "model": "accounts.specialization",
+        "pk": 1,
+        "fields": {
+            "name": "Plumber"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 2,
+        "fields": {
+            "name": "Electrician"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 3,
+        "fields": {
+            "name": "Carpenter"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 4,
+        "fields": {
+            "name": "Painter"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 5,
+        "fields": {
+            "name": "Welder"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 6,
+        "fields": {
+            "name": "Mechanic"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 7,
+        "fields": {
+            "name": "IT Specialist"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 8,
+        "fields": {
+            "name": "Cleaner"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 9,
+        "fields": {
+            "name": "Cook"
+        }
+    },
+    {
+        "model": "accounts.specialization",
+        "pk": 10,
+        "fields": {
+            "name": "Driver"
+        }
+    }
+]
